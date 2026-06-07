@@ -1,0 +1,188 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin UniManager",
+      "email": "admin@unimanager.ma",
+      "password": "password",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Pr. Salma Idrissi",
+      "email": "professeur@unimanager.ma",
+      "password": "password",
+      "role": "professeur"
+    },
+    {
+      "id": "3",
+      "name": "Yassine El Amrani",
+      "email": "etudiant@unimanager.ma",
+      "password": "password",
+      "role": "étudiant"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "nom": "El Amrani",
+      "prenom": "Yassine",
+      "email": "yassine.elamrani@unimanager.ma",
+      "filiere": "Informatique",
+      "niveau": "Licence 3"
+    },
+    {
+      "id": "2",
+      "nom": "Bennani",
+      "prenom": "Nour",
+      "email": "nour.bennani@unimanager.ma",
+      "filiere": "Mathématiques",
+      "niveau": "Master 1"
+    },
+    {
+      "id": "3",
+      "nom": "Ait Lahcen",
+      "prenom": "Meryem",
+      "email": "meryem.aitlahcen@unimanager.ma",
+      "filiere": "Économie",
+      "niveau": "Licence 2"
+    },
+    {
+      "id": "4",
+      "nom": "Rami",
+      "prenom": "Hamza",
+      "email": "hamza.rami@unimanager.ma",
+      "filiere": "Droit",
+      "niveau": "Master 2"
+    },
+    {
+      "id": "5",
+      "nom": "Fassi",
+      "prenom": "Imane",
+      "email": "imane.fassi@unimanager.ma",
+      "filiere": "Physique",
+      "niveau": "Licence 1"
+    },
+    {
+      "id": "6",
+      "nom": "Tazi",
+      "prenom": "Omar",
+      "email": "omar.tazi@unimanager.ma",
+      "filiere": "Informatique",
+      "niveau": "Master 1"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "1",
+      "nom": "Pr. Salma Idrissi",
+      "specialite": "Intelligence artificielle",
+      "email": "salma.idrissi@unimanager.ma"
+    },
+    {
+      "id": "2",
+      "nom": "Pr. Karim Alaoui",
+      "specialite": "Bases de données",
+      "email": "karim.alaoui@unimanager.ma"
+    },
+    {
+      "id": "3",
+      "nom": "Pr. Leila Mansouri",
+      "specialite": "Droit administratif",
+      "email": "leila.mansouri@unimanager.ma"
+    },
+    {
+      "id": "4",
+      "nom": "Pr. Mehdi Berrada",
+      "specialite": "Économétrie",
+      "email": "mehdi.berrada@unimanager.ma"
+    }
+  ],
+  "modules": [
+    {
+      "id": "1",
+      "nom": "Angular avancé",
+      "professeur": "Pr. Salma Idrissi",
+      "semestre": "S5"
+    },
+    {
+      "id": "2",
+      "nom": "Systèmes de bases de données",
+      "professeur": "Pr. Karim Alaoui",
+      "semestre": "S4"
+    },
+    {
+      "id": "3",
+      "nom": "Droit public",
+      "professeur": "Pr. Leila Mansouri",
+      "semestre": "S3"
+    },
+    {
+      "id": "4",
+      "nom": "Analyse économique",
+      "professeur": "Pr. Mehdi Berrada",
+      "semestre": "S2"
+    }
+  ],
+  "grades": [
+    {
+      "id": "1",
+      "etudiant": "Yassine El Amrani",
+      "module": "Angular avancé",
+      "note": 16
+    },
+    {
+      "id": "2",
+      "etudiant": "Nour Bennani",
+      "module": "Systèmes de bases de données",
+      "note": 15
+    },
+    {
+      "id": "3",
+      "etudiant": "Meryem Ait Lahcen",
+      "module": "Analyse économique",
+      "note": 14
+    },
+    {
+      "id": "4",
+      "etudiant": "Hamza Rami",
+      "module": "Droit public",
+      "note": 13
+    }
+  ],
+  "schedule": [
+    {
+      "id": "1",
+      "jour": "Lundi",
+      "heure": "09:00 - 11:00",
+      "module": "Angular avancé",
+      "professeur": "Pr. Salma Idrissi",
+      "salle": "B204"
+    },
+    {
+      "id": "2",
+      "jour": "Mardi",
+      "heure": "10:00 - 12:00",
+      "module": "Systèmes de bases de données",
+      "professeur": "Pr. Karim Alaoui",
+      "salle": "A102"
+    },
+    {
+      "id": "3",
+      "jour": "Mercredi",
+      "heure": "14:00 - 16:00",
+      "module": "Droit public",
+      "professeur": "Pr. Leila Mansouri",
+      "salle": "C011"
+    },
+    {
+      "id": "4",
+      "jour": "Jeudi",
+      "heure": "08:30 - 10:30",
+      "module": "Analyse économique",
+      "professeur": "Pr. Mehdi Berrada",
+      "salle": "D310"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
