@@ -38,6 +38,33 @@
   margin-top: 2px;
 }
 
+.sidebar-meta {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 16px;
+  padding: 0 10px 10px;
+  border-bottom: 1px solid var(--app-border);
+}
+
+.sidebar-meta p {
+  margin: 0;
+  color: var(--app-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.role-badge {
+  width: fit-content;
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: var(--app-primary-soft);
+  color: var(--app-primary);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .nav-list {
   display: grid;
   gap: 6px;

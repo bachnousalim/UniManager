@@ -35,9 +35,14 @@ interface NavItem {
           <span class="brand-mark">U</span>
           <span>
             <strong>UniManager</strong>
-            <small>Gestion universitaire</small>
+            <small>{{ currentRoleLabel() }} · {{ sidebarSubtitle() }}</small>
           </span>
         </a>
+
+        <div class="sidebar-meta">
+          <span class="role-badge">{{ currentRoleLabel() }}</span>
+          <p>{{ auth.session()?.name }}</p>
+        </div>
 
         <nav class="nav-list">
           @for (item of visibleNav(); track item.route) {
@@ -60,7 +65,7 @@ interface NavItem {
           </button>
           <div>
             <strong>Bonjour, {{ auth.session()?.name }}</strong>
-            <span>{{ auth.session()?.role }}</span>
+            <span>{{ currentRoleLabel() }}</span>
           </div>
           <span class="spacer"></span>
           <button mat-icon-button (click)="theme.toggle()" matTooltip="Changer le thème">
@@ -92,6 +97,32 @@ export class MainLayoutComponent {
     { label: 'Emploi du temps', icon: 'calendar_month', route: '/schedule' },
     { label: 'Profil', icon: 'person', route: '/profile' }
   ];
+
+  readonly currentRoleLabel = computed(() => {
+    switch (this.auth.session()?.role) {
+      case 'admin':
+        return 'Administration';
+      case 'professeur':
+        return 'Professeur';
+      case 'étudiant':
+        return 'Étudiant';
+      default:
+        return 'Invité';
+    }
+  });
+
+  readonly sidebarSubtitle = computed(() => {
+    switch (this.auth.session()?.role) {
+      case 'admin':
+        return 'Accès complet à la gestion académique';
+      case 'professeur':
+        return 'Suivi des étudiants, notes et emplois du temps';
+      case 'étudiant':
+        return 'Consultation de votre espace personnel';
+      default:
+        return 'Connectez-vous pour accéder à votre espace';
+    }
+  });
 
   readonly visibleNav = computed(() => {
     const role = this.auth.session()?.role;
